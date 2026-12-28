@@ -5,6 +5,8 @@ Off-road rover navigation with reinforcement learning</p>
 
 <p align="center">ROS 2 Humble · Gazebo · Gymnasium · Stable-Baselines3</p>
 
+<p align="center"><a href="https://tengyaoxu.github.io/Offroad-Robot-RL-Navigation/"><strong>交互演示 · Live demo</strong></a> · <a href="docs/training.svg">训练曲线</a> · <a href="docs/simulation.md">仿真接入</a> · <a href="UPSTREAM.md">来源与许可</a></p>
+
 <table align="center">
 <tr><th align="center">Inspect · 坡地巡检</th><th align="center">Island · 岛屿行驶</th></tr>
 <tr>
