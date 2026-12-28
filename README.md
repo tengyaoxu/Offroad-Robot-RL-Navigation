@@ -3,7 +3,8 @@
 <p align="center"><strong>基于强化学习的越野轮式机器人自主导航</strong><br>
 Off-road rover navigation with reinforcement learning</p>
 
-<p align="center">ROS 2 Humble · Gazebo · Gymnasium · Stable-Baselines3</p>
+<p align="center">ROS 2 Humble · Gazebo · Gymnasium · Stable-Baselines3<br>
+<sub>主要开发期约为 2025 年 12 月至 2026 年 4 月。</sub></p>
 
 <p align="center"><a href="https://tengyaoxu.github.io/Offroad-Robot-RL-Navigation/"><strong>交互演示 · Live demo</strong></a> · <a href="docs/training.svg">训练曲线</a> · <a href="docs/simulation.md">仿真接入</a> · <a href="UPSTREAM.md">来源与许可</a></p>
 
